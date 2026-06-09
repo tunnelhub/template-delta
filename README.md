@@ -21,21 +21,21 @@ Você pode personalizar essas configurações no arquivo **tunnelhub.yml**.
 
 ### Instruções:
 
-* Você pode instalar todas as dependências com `npm install` ou `yarn`.
+* Você pode instalar todas as dependências com `pnpm install`.
 * Sua lógica principal está no arquivo `src/index.ts`.
 * Você pode verificar nosso teste de exemplo na pasta `__tests__`. Nossos testes são escritos usando  
   [Jest](https://www.npmjs.com/package/jest).
-* Para rodar seus testes, basta executar `yarn run test`
-* Para fazer o deploy da sua automação, compacte todo o projeto em um arquivo zip. Use `yarn run build` para
+* Para rodar seus testes, basta executar `pnpm run test`
+* Para fazer o deploy da sua automação, compacte todo o projeto em um arquivo zip. Use `pnpm run build` para
   transpilar  
   todo o seu código e bibliotecas usando esbuild e salvar na pasta `dist`.
 * Consulte nossa [documentação](https://docs.tunnelhub.io) para mais informações.
 
 Para fazer o deploy, execute o comando:
 
-* `yarn run build && th deploy-automation --env ENVNAME --message "Mensagem de deploy"`
+* `pnpm run build && th deploy-automation --env ENVNAME --message "Mensagem de deploy"`
 
 Por conveniência, foram criados alguns scripts auxiliares:
 
-* Para ambiente DEV: `yarn run deploy:dev --message "Mensagem de deploy"`
-* Para ambiente PRD: `yarn run deploy:prd --message "Mensagem de deploy"`
+* Para ambiente DEV: `pnpm run deploy:dev --message "Mensagem de deploy"`
+* Para ambiente PRD: `pnpm run deploy:prd --message "Mensagem de deploy"`
